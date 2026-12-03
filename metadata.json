@@ -1,0 +1,6 @@
+{
+  "name": "NeuralScope",
+  "description": "Independent AI, Machine Learning & Technology journalism, benchmark analysis, AI tool comparisons, and hands-on tutorials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

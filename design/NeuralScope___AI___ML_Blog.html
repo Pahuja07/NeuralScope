@@ -1,0 +1,1023 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeuralScope — AI, Machine Learning &amp; Technology</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e14eb9222d193872===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#3400C5',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4B2AE8',
+        'light-on-primary-container': '#C9C3FF',
+        'light-secondary': '#BA0035',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E21E49',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#613100',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#824500',
+        'light-on-tertiary-container': '#FFBC86',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF8FF',
+        'light-on-background': '#1C1A25',
+        'light-surface': '#FCF8FF',
+        'light-surface-dim': '#DCD8E6',
+        'light-surface-bright': '#FCF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F1FF',
+        'light-surface-container': '#F0ECFA',
+        'light-surface-container-high': '#EBE6F5',
+        'light-surface-container-highest': '#E5E0EF',
+        'light-on-surface': '#1C1A25',
+        'light-surface-variant': '#E4E0F5',
+        'light-on-surface-variant': '#474556',
+        'light-outline': '#787588',
+        'light-outline-variant': '#C8C4D9',
+        'light-inverse-surface': '#312F3A',
+        'light-inverse-on-surface': '#F3EEFD',
+        'light-inverse-primary': '#C6BFFF',
+        'dark-primary': '#C6BFFF',
+        'dark-on-primary': '#2800A0',
+        'dark-primary-container': '#4B2AE8',
+        'dark-on-primary-container': '#C9C3FF',
+        'dark-secondary': '#FFB3B6',
+        'dark-on-secondary': '#68001A',
+        'dark-secondary-container': '#CC003C',
+        'dark-on-secondary-container': '#FFDCDC',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#824500',
+        'dark-on-tertiary-container': '#FFBC86',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13121C',
+        'dark-on-background': '#E5E0EF',
+        'dark-surface': '#13121C',
+        'dark-surface-dim': '#13121C',
+        'dark-surface-bright': '#393843',
+        'dark-surface-container-lowest': '#0E0D17',
+        'dark-surface-container-low': '#1C1A25',
+        'dark-surface-container': '#201E29',
+        'dark-surface-container-high': '#2A2933',
+        'dark-surface-container-highest': '#35333E',
+        'dark-on-surface': '#E5E0EF',
+        'dark-surface-variant': '#474556',
+        'dark-on-surface-variant': '#C8C4D9',
+        'dark-outline': '#928EA2',
+        'dark-outline-variant': '#474556',
+        'dark-inverse-surface': '#E5E0EF',
+        'dark-inverse-on-surface': '#312F3A',
+        'dark-inverse-primary': '#5539F2',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['38px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,600;0,700;1,600&amp;family=Commissioner:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Editorial Utility Strip -->
+    <div class="bg-light-inverse-surface text-light-inverse-on-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xs flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-block w-2 h-2 rounded-full bg-light-secondary-container" aria-hidden="true"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider">
+            LIVE COVERAGE: NEURALIPS &amp; OPEN-WEIGHT BENCHMARKS 2026
+          </span>
+        </div>
+        <div class="hidden sm:flex items-center gap-gutter-md font-label text-label-md tabular-nums">
+          <span data-design-text-token="label-md">DEC 2, 2026</span>
+          <span aria-hidden="true" class="text-light-outline-variant">|</span>
+          <a href="#newsletter" class="hover:text-light-inverse-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-md">DAILY BRIEFING</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary Verge-Style Sticky Navigation Header -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+        <div class="flex items-center justify-between gap-gutter-md py-gutter-md">
+          <!-- Brand Masthead -->
+          <a href="#home" class="flex items-center gap-gutter-sm shrink-0 group focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+            <div class="w-9 h-9 rounded bg-light-primary flex items-center justify-center text-light-on-primary">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">neurology</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface leading-none tracking-tight group-hover:text-light-primary transition-colors duration-state-change">
+                NeuralScope
+              </span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">
+                AI &amp; ML JOURNAL
+              </span>
+            </div>
+          </a>
+
+          <!-- Primary Navigation Links (Exact Requested Items) -->
+          <nav aria-label="Primary navigation" class="hidden xl:flex items-center gap-gutter-xs">
+            <a href="#home" aria-current="page" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-primary bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">Home</span>
+            </a>
+            <a href="#ai" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">AI</span>
+            </a>
+            <a href="#machine-learning" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Machine Learning</span>
+            </a>
+            <a href="#generative-ai" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Generative AI</span>
+            </a>
+            <a href="#ai-tools" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">AI Tools</span>
+            </a>
+            <a href="#technology" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Technology</span>
+            </a>
+            <a href="#tutorials" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Tutorials</span>
+            </a>
+            <a href="#about" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">About</span>
+            </a>
+          </nav>
+
+          <!-- Header Actions -->
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <!-- COMPONENT: button-icon -->
+            <button id="search-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search articles" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+            </button>
+
+            <!-- COMPONENT: button-primary -->
+            <a href="#newsletter" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Subscribe Free</span>
+            </a>
+
+            <!-- Mobile Nav Toggle -->
+            <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Expandable Search Drawer -->
+        <div id="search-bar-panel" class="hidden pb-gutter-md border-t border-light-outline-variant pt-gutter-md">
+          <div class="max-w-2xl flex items-end gap-gutter-sm">
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex-1 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Search articles &amp; tutorials</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-md">search</span>
+                <input id="site-search-input" type="search" placeholder="Search LLMs, PyTorch, Hugging Face..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Compact Secondary Nav Row on Tablet/Mobile -->
+        <nav id="mobile-nav-drawer" aria-label="Mobile navigation" class="hidden xl:hidden pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+          <div class="flex flex-wrap gap-gutter-xs">
+            <a href="#home" aria-current="page" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-primary bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">Home</span>
+            </a>
+            <a href="#ai" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">AI</span>
+            </a>
+            <a href="#machine-learning" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">Machine Learning</span>
+            </a>
+            <a href="#generative-ai" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">Generative AI</span>
+            </a>
+            <a href="#ai-tools" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">AI Tools</span>
+            </a>
+            <a href="#technology" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">Technology</span>
+            </a>
+            <a href="#tutorials" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">Tutorials</span>
+            </a>
+            <a href="#about" class="px-gutter-sm py-gutter-xs rounded font-body text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">About</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Editorial Content -->
+    <main id="home" class="flex-1">
+
+      <!-- SECTION 1: Verge-Style Front Page Hero + Live Newsroom Stream -->
+      <section id="ai" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin pt-gutter-lg lg:pt-gutter-xl pb-section border-b border-light-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-start">
+
+          <!-- Lead Breaking Story (8 columns on desktop) -->
+          <article class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <a href="#lead-story" class="group block rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIKNqkCY9DAGdtweudH17jTrJEKVvMeLcMiDYPHePNXNasJdQpturIjvYbT4Jb8dGMKKYeu5uiQBVPr6bDPXvAWZ9D2vhDgoKfFPldGnzeR12dJTb6sASIm6N3TriJiVH6qwWO0Ug-osKjKJrOB2J-au7uojsKypd1e_BWazqKPh61XqrcggxsaV0M3SqLhJOXTEnY5cI4-cMaSlJevCmX_YtjFsPAveTRsJUrVcGCr6o_OY-71EsrFQ" alt="Next-generation AI compute cluster aisle with fiber-optic interconnects" class="w-full h-full object-cover group-hover:scale-[1.01] transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="6adcc21cee6b6e0e===../../images/hero_ai_cluster.jpg">
+              </div>
+            </a>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-md uppercase">
+                  BREAKING ANALYSIS
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">
+                  ARTIFICIAL INTELLIGENCE
+                </span>
+                <span aria-hidden="true" class="text-light-on-surface-variant">•</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">
+                  6 MIN READ
+                </span>
+              </div>
+
+              <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+                <a href="#lead-story" class="hover:text-light-primary transition-colors duration-state-change">
+                  Frontier reasoning models are hitting a memory wall—and open-source clusters are rewriting the playbook
+                </a>
+              </h1>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+                Inside the shift from brute-force pretraining to sparse test-time compute, disaggregated KV-caching, and verifiable open-weight reasoning pipelines.
+              </p>
+
+              <div class="pt-gutter-xs flex items-center gap-gutter-md font-label text-label-md text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="label-md" class="text-light-on-surface">By Marcus Sterling</span>
+                <span aria-hidden="true" class="text-light-on-surface-variant">•</span>
+                <span data-design-text-token="label-md">Updated 24 mins ago</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right Sidebar: Verge-Style "Today's Stream" (4 columns on desktop) -->
+          <aside aria-label="Latest AI news stream" class="lg:col-span-4 flex flex-col gap-gutter-md lg:border-l lg:border-light-outline-variant lg:pl-gutter-lg">
+            <div class="flex items-center justify-between border-b border-light-on-surface pb-gutter-sm">
+              <h2 data-design-text-token="headline-sm" class="font-body text-headline-sm uppercase tracking-wide text-light-on-surface">
+                The AI Stream
+              </h2>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">
+                LIVE FEED
+              </span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <!-- COMPONENT: card-interactive -->
+              <a href="#stream-1" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-gutter-xs p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">GENERATIVE AI</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">38m ago</span>
+                </header>
+                <h3 data-design-text-token="headline-sm" class="font-body text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">
+                  Open weights leaderboard adds reasoning latency and VRAM benchmarks
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Compare tokens-per-second across 40+ quantized models on consumer GPUs.
+                </p>
+              </a>
+
+              <!-- COMPONENT: card-interactive -->
+              <a href="#stream-2" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-gutter-xs p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">TECHNOLOGY</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">1h ago</span>
+                </header>
+                <h3 data-design-text-token="headline-sm" class="font-body text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">
+                  Why local-first inference is reshaping developer laptops in 2026
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Unified memory bandwidth now matters more than peak NPU teraflops.
+                </p>
+              </a>
+
+              <!-- COMPONENT: card-interactive -->
+              <a href="#stream-3" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-gutter-xs p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">HUGGING FACE</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">3h ago</span>
+                </header>
+                <h3 data-design-text-token="headline-sm" class="font-body text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">
+                  Transformers v5 introduces zero-copy safetensors streaming
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Cold-start model loading drops by 62% on serverless inference endpoints.
+                </p>
+              </a>
+
+              <!-- COMPONENT: card-interactive -->
+              <a href="#stream-4" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-gutter-xs p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">AI TOOLS</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">5h ago</span>
+                </header>
+                <h3 data-design-text-token="headline-sm" class="font-body text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance">
+                  We tested 6 autonomous coding agents on real production repos
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Here is where multi-file refactoring succeeds—and where human review wins.
+                </p>
+              </a>
+            </div>
+          </aside>
+
+        </div>
+      </section>
+
+      <!-- SECTION 2: Generative AI Learning Hub (4 Core Tracks) -->
+      <section id="generative-ai" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section border-b border-light-outline-variant">
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-md mb-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">GENERATIVE AI</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface">
+              Learn Generative AI
+            </h2>
+          </div>
+          <a href="#tutorials" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+            <span data-design-text-token="label-lg">Explore All Guides</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-genai-track" data-component-type="card" data-component-variant="action" class="h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">FOUNDATIONS</span>
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">neurology</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+                Large Language Models
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Transformer architectures, tokenization, context windows, and choosing between frontier and open-weight models.
+            </p>
+            <footer class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">12 GUIDES</span>
+              <a href="#llm-guide" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Start Track</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-genai-track" data-component-type="card" data-component-variant="action" class="h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">TECHNIQUES</span>
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">edit_note</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+                Prompt Engineering
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Chain-of-thought reasoning, few-shot templates, system instructions, and structured JSON output patterns.
+            </p>
+            <footer class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">9 GUIDES</span>
+              <a href="#prompt-guide" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Start Track</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-genai-track" data-component-type="card" data-component-variant="action" class="h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">KNOWLEDGE</span>
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">database</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+                RAG
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Document chunking, vector embeddings, hybrid retrieval, and reranking for grounded, citation-backed answers.
+            </p>
+            <footer class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">10 GUIDES</span>
+              <a href="#rag-guide" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Start Track</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-genai-track" data-component-type="card" data-component-variant="action" class="h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">WORKFLOWS</span>
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">account_tree</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+                AI Automation
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Multi-step agentic pipelines, API tool calling, webhook orchestration, and human-in-the-loop approvals.
+            </p>
+            <footer class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">8 GUIDES</span>
+              <a href="#automation-guide" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Start Track</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 2B: AI Tools Directory & Comparisons -->
+      <section id="ai-tools" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section border-b border-light-outline-variant">
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-md mb-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">AI TOOLS &amp; REVIEWS</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface">
+              AI Tools &amp; Comparisons
+            </h2>
+          </div>
+          <a href="#ai-tools" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+            <span data-design-text-token="label-lg">Browse Tool Directory</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- AI Writing Tools -->
+          <article data-component-id="card-ai-tool" data-component-type="card" data-component-variant="action" class="h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">CONTENT</span>
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">article</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+                AI Writing Tools
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Editorial drafting, tone calibration, research synthesis, and fact-checked long-form writing assistants.
+            </p>
+            <footer class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">14 TOOLS</span>
+              <a href="#writing-tools" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Explore Tools</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- AI Coding Tools -->
+          <article data-component-id="card-ai-tool" data-component-type="card" data-component-variant="action" class="h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">ENGINEERING</span>
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">code</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+                AI Coding Tools
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              IDE copilots, terminal coding agents, automated PR reviewers, and multi-file refactoring benchmarks.
+            </p>
+            <footer class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">18 TOOLS</span>
+              <a href="#coding-tools" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Explore Tools</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- AI Productivity Tools -->
+          <article data-component-id="card-ai-tool" data-component-type="card" data-component-variant="action" class="h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">WORKFLOW</span>
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">bolt</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+                AI Productivity Tools
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Meeting note-takers, inbox triage, slide builders, and workspace search copilots tested in daily work.
+            </p>
+            <footer class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">16 TOOLS</span>
+              <a href="#productivity-tools" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Explore Tools</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- AI Tool Comparisons -->
+          <article data-component-id="card-ai-tool" data-component-type="card" data-component-variant="action" class="h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">HEAD-TO-HEAD</span>
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">compare_arrows</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+                AI Tool Comparisons
+              </h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Side-by-side accuracy, latency, pricing, and data-privacy breakdowns across top AI platforms.
+            </p>
+            <footer class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">22 REVIEWS</span>
+              <a href="#tool-comparisons" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Compare Now</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Analytics Vidhya Style AI/ML & Data Science Tutorials -->
+      <section id="tutorials" class="bg-light-surface-container-low border-b border-light-outline-variant py-section">
+        <div id="machine-learning" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-tertiary text-title-md" aria-hidden="true">analytics</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">ANALYTICS VIDHYA LEARNING TRACKS</span>
+              </div>
+              <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface">
+                AI, ML &amp; Data Science Tutorials
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Practical, code-first guides inspired by Analytics Vidhya—covering end-to-end data science pipelines, classical ML, deep learning, and production GenAI.
+              </p>
+            </div>
+
+            <!-- Interactive Filter Chips -->
+            <div id="tutorial-filters" class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter tutorials by topic">
+              <!-- COMPONENT: chip-filter-active -->
+              <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" data-filter="all" aria-pressed="true" type="button" class="tutorial-filter-btn inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">All Tutorials</span>
+              </button>
+
+              <!-- COMPONENT: chip-action -->
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="data-science" aria-pressed="false" type="button" class="tutorial-filter-btn inline-flex items-center px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Data Science</span>
+              </button>
+
+              <!-- COMPONENT: chip-action -->
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="machine-learning" aria-pressed="false" type="button" class="tutorial-filter-btn inline-flex items-center px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Machine Learning</span>
+              </button>
+
+              <!-- COMPONENT: chip-with-icon -->
+              <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" data-filter="genai" aria-pressed="false" type="button" class="tutorial-filter-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-label text-label-md hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">auto_awesome</span>
+                <span data-design-text-token="label-md">GenAI &amp; LLMs</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Featured Visual AI/ML & Data Science Tutorial Pair -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg mb-gutter-lg items-stretch">
+            <!-- Tutorial Feature 1 -->
+            <article data-topic="machine-learning" data-component-id="card-tutorial-featured" data-component-type="card" data-component-variant="elevated" class="tutorial-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <div class="aspect-video w-full bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDs-neGslswo85Bh_XOy-i2COQCUqO9ORDajyRlT2VzlSzyRV6bispIOou4V0ChOWnZjHwObCAs6dGkJNw9xrincXUpXx9HWE73ph57g6dy_1lh3HZNGHb-CVZnVMp5ZKik7FzptggD-fTVL3AHh5IzLLKgGbYrsX6lH2DWzDbtBuAQrttonY4xTjs8DbOHmrDUdJ2VJSa3rirQs1nlXLOrVXfmGathEvqIv_DPeZe_pA-twWENNrwkjQ1A0uA0qbva36p35GbX" alt="Isometric illustration of machine learning pipeline blocks and model optimization" class="w-full h-full object-cover" data-stitch-original-src="9d3339f144be8a71===../../images/tutorial_huggingface_finetune.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">MACHINE LEARNING • INTERMEDIATE</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">15 MIN READ</span>
+                  </div>
+                  <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+                    End-to-end feature engineering &amp; XGBoost tuning for tabular data
+                  </h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Master target encoding, SHAP explainability, and Bayesian hyperparameter search with Optuna to win real-world tabular ML benchmarks.
+                </p>
+                <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">python • xgboost • optuna</span>
+                  <a href="#tutorial-xgboost" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                    <span data-design-text-token="label-lg">Read Tutorial</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Tutorial Feature 2 -->
+            <article data-topic="genai" data-component-id="card-tutorial-featured" data-component-type="card" data-component-variant="elevated" class="tutorial-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <div class="aspect-video w-full bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFvmX0f0LvTjLSLVbwQ8AiTHXWztgs9u7kC59aKLo-wsaVzOehRWpTWT-aNLBzpgORrP7QAEKLa0TBJi94NsGyyltQ3MhuVxVEXeHa5LCKyDK3SRio3zNiwU2JZuItMK5pMv77kr6wSpZ8j-tUnq-hEcS95lipoOA4bg-kd4oQXvYfsMzfCCKLAvRTXpkJBB7xdxgJ9i5JmitOisCNMUduRDEBS_xXOXHUq0J_UdxaftsYKVWiwlJmZ9KU-AmlRyXy-YBN" alt="Geometric illustration of multi-agent RAG workflows and vector retrieval" class="w-full h-full object-cover" data-stitch-original-src="64aee98171938c0e===../../images/tutorial_multimodal_agents.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">GENAI &amp; LLMS • ADVANCED</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">12 MIN READ</span>
+                  </div>
+                  <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+                    Building hybrid RAG &amp; agentic workflows with LangGraph and Qdrant
+                  </h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Combine dense + BM25 sparse retrieval, cross-encoder reranking, and stateful tool-calling agents for accurate enterprise Q&amp;A.
+                </p>
+                <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">langgraph • qdrant • rag</span>
+                  <a href="#tutorial-rag" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                    <span data-design-text-token="label-lg">Read Tutorial</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <!-- Compact Data Science & ML Tutorial Action Cards Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-action -->
+            <article data-topic="data-science" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tutorial-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">DATA SCIENCE</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">10 MIN READ</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+                  Exploratory data analysis at scale with Polars &amp; DuckDB
+                </h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Process 100M-row Parquet datasets locally in seconds using lazy evaluation and SQL-in-Python workflows.
+              </p>
+              <footer class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">polars • duckdb • sql</span>
+                <a href="#tutorial-polars" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Read Tutorial</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- COMPONENT: card-action -->
+            <article data-topic="data-science" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tutorial-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">TIME SERIES</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">14 MIN READ</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+                  Demand forecasting with Prophet, LightGBM, and conformal intervals
+                </h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Handle seasonality, holiday spikes, and calibrated uncertainty bounds in retail forecasting pipelines.
+              </p>
+              <footer class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">lightgbm • prophet</span>
+                <a href="#tutorial-forecasting" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Read Tutorial</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- COMPONENT: card-action -->
+            <article data-topic="machine-learning" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tutorial-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">MLOPS &amp; EVALS</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">11 MIN READ</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+                  Detecting data drift &amp; model decay in production with Evidently
+                </h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Set up automated feature-distribution monitors, PSI alerts, and scheduled retraining triggers.
+              </p>
+              <footer class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">mlflow • evidently</span>
+                <a href="#tutorial-mlops" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Read Tutorial</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Technology & Newsletter Dispatch -->
+      <section id="technology" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+
+          <!-- Left: Technology & Policy Briefs (7 cols) -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+                Tech &amp; Research
+              </h2>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">
+                THIS WEEK
+              </span>
+            </div>
+
+            <div class="flex flex-col divide-y divide-light-outline-variant">
+              <article class="py-gutter-md flex flex-col sm:flex-row sm:items-baseline justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">COMPUTE &amp; SILICON</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                    <a href="#tech-1" class="hover:text-light-primary transition-colors duration-state-change">
+                      HBM4 packaging bottlenecks could define 2027 training cluster budgets
+                    </a>
+                  </h3>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant shrink-0 tabular-nums">Dec 1, 2026</span>
+              </article>
+
+              <article class="py-gutter-md flex flex-col sm:flex-row sm:items-baseline justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">OPEN SOURCE</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                    <a href="#tech-2" class="hover:text-light-primary transition-colors duration-state-change">
+                      European open-science consortium releases 4T-token multilingual corpus
+                    </a>
+                  </h3>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant shrink-0 tabular-nums">Nov 30, 2026</span>
+              </article>
+
+              <article class="py-gutter-md flex flex-col sm:flex-row sm:items-baseline justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-tertiary">AI TOOLS</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                    <a href="#tech-3" class="hover:text-light-primary transition-colors duration-state-change">
+                      Browser-native WebGPU runtimes now run 7B parameter models offline
+                    </a>
+                  </h3>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant shrink-0 tabular-nums">Nov 29, 2026</span>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right: Newsletter Signup Box (5 cols) -->
+          <div id="newsletter" class="lg:col-span-5 rounded-md border border-light-outline-variant bg-light-surface-container p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">NEURALSCOPE DISPATCH</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+                The morning briefing for AI builders and tech readers
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Every weekday at 8:00 AM PT: breaking model releases, key research papers, and one hands-on AI/ML &amp; Data Science tutorial.
+              </p>
+            </div>
+
+            <form id="newsletter-form" class="flex flex-col gap-gutter-md">
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Work or personal email</span>
+                <input id="newsletter-email" type="email" required placeholder="reader@neuralscope.ai" aria-describedby="newsletter-hint" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <span id="newsletter-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Zero spam. Unsubscribe in one click.
+                </span>
+              </label>
+
+              <!-- COMPONENT: button-primary -->
+              <button id="newsletter-submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Subscribe to Dispatch</span>
+              </button>
+
+              <p id="newsletter-status" role="status" class="hidden font-label text-label-md text-light-primary">
+                Subscribed! Check your inbox for tomorrow morning&#39;s AI briefing.
+              </p>
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer id="about" class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-outline">
+          <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-8 h-8 rounded bg-light-primary-container flex items-center justify-center text-light-on-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">neurology</span>
+              </div>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md">NeuralScope</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-outline-variant max-w-prose text-pretty">
+              Independent journalism, benchmark analysis, and hands-on machine learning tutorials for the AI engineering community and curious tech readers.
+            </p>
+          </div>
+
+          <div class="md:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-inverse-primary">SECTIONS</span>
+              <a href="#home" class="font-body text-body-sm hover:underline">Home</a>
+              <a href="#ai" class="font-body text-body-sm hover:underline">AI</a>
+              <a href="#machine-learning" class="font-body text-body-sm hover:underline">Machine Learning</a>
+              <a href="#generative-ai" class="font-body text-body-sm hover:underline">Generative AI</a>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-inverse-primary">EXPLORE</span>
+              <a href="#ai-tools" class="font-body text-body-sm hover:underline">AI Tools</a>
+              <a href="#technology" class="font-body text-body-sm hover:underline">Technology</a>
+              <a href="#tutorials" class="font-body text-body-sm hover:underline">Tutorials</a>
+              <a href="#about" class="font-body text-body-sm hover:underline">About</a>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-inverse-primary">RESOURCES</span>
+              <a href="#tutorials" class="font-body text-body-sm hover:underline">Data Science Guides</a>
+              <a href="#newsletter" class="font-body text-body-sm hover:underline">Daily Dispatch</a>
+              <a href="#ai" class="font-body text-body-sm hover:underline">Model Benchmarks</a>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-inverse-primary">PUBLICATION</span>
+              <a href="#about" class="font-body text-body-sm hover:underline">Editorial Standards</a>
+              <a href="#about" class="font-body text-body-sm hover:underline">Contact Newsroom</a>
+              <a href="#about" class="font-body text-body-sm hover:underline">RSS &amp; API</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-label text-label-md text-light-outline-variant">
+          <span data-design-text-token="label-md">© 2026 NeuralScope Media. Built for open AI journalism.</span>
+          <span data-design-text-token="label-md">San Francisco • London • Zurich</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // Search bar toggle
+      const searchToggle = document.getElementById('search-toggle-btn');
+      const searchPanel = document.getElementById('search-bar-panel');
+      const searchInput = document.getElementById('site-search-input');
+
+      if (searchToggle && searchPanel) {
+        searchToggle.addEventListener('click', function () {
+          const isOpen = !searchPanel.classList.contains('hidden');
+          searchPanel.classList.toggle('hidden', isOpen);
+          searchToggle.setAttribute('aria-expanded', String(!isOpen));
+          if (!isOpen && searchInput) {
+            searchInput.focus();
+          }
+        });
+      }
+
+      // Mobile menu toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener('click', function () {
+          const isOpen = !mobileDrawer.classList.contains('hidden');
+          mobileDrawer.classList.toggle('hidden', isOpen);
+          mobileBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+      }
+
+      // Hugging Face tutorial filter chips
+      const filterButtons = document.querySelectorAll('.tutorial-filter-btn');
+      const tutorialCards = document.querySelectorAll('.tutorial-card');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const selected = btn.getAttribute('data-filter');
+
+          filterButtons.forEach(function (other) {
+            const active = other === btn;
+            other.setAttribute('aria-pressed', String(active));
+            other.classList.toggle('bg-light-primary', active);
+            other.classList.toggle('text-light-on-primary', active);
+            other.classList.toggle('bg-light-surface-container-lowest', !active);
+            other.classList.toggle('text-light-on-surface-variant', !active);
+            other.classList.toggle('border', !active);
+            other.classList.toggle('border-light-outline-variant', !active);
+          });
+
+          tutorialCards.forEach(function (card) {
+            const topic = card.getAttribute('data-topic');
+            const show = selected === 'all' || topic === selected;
+            card.classList.toggle('hidden', !show);
+          });
+        });
+      });
+
+      // Newsletter form confirmation
+      const newsletterForm = document.getElementById('newsletter-form');
+      const newsletterStatus = document.getElementById('newsletter-status');
+      if (newsletterForm && newsletterStatus) {
+        newsletterForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          newsletterStatus.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
